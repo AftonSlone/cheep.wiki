@@ -39,8 +39,22 @@
 
 | Column Name    | Data Type     | Details                 |
 | -------------- | ------------- | ---------------------   |
-| id             | integer       | not null, primary key   |
 | user_id        | integer       | not null, foreign key   |
 | cheep_id       | integer       | not null, foreign key   |
-| createdAt      | datetime      | not null                |
-| updatedAt      | datetime      | not null                |
+
+
+
+## recheeps
+
+| Column Name    | Data Type     | Details                 |
+| -------------- | ------------- | ---------------------   |
+| user_id        | integer       | not null, foreign key   |
+| cheep_id       | integer       | not null, foreign key   |
+
+
+## follows
+
+| Column Name    | Data Type     | Details                 |
+| -------------- | ------------- | ---------------------   |
+| follower_id    | integer       | not null, foreign key   |
+| followed_id    | integer       | not null, foreign key   |
