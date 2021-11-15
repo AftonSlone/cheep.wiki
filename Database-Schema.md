@@ -23,6 +23,7 @@
 | createdAt      | datetime      | not null                |
 | updatedAt      | datetime      | not null                |
 
+# user_ud references users
 
 ## cheep_photos
 
