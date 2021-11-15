@@ -37,6 +37,49 @@
 
 * cheep_id references cheeps
 
+
+
+
+
+
+
+
+
+
+
+
+
+## messages
+
+| Column Name    | Data Type     | Details                 |
+| -------------- | ------------- | ---------------------   |
+| id             | integer       | not null, primary key   |
+| user_id        | integer       | not null                |
+| content        | string        | not null                |
+| createdAt      | datetime      | not null                |
+| updatedAt      | datetime      | not null                |
+
+* user_ud references users
+
+## message_photos
+
+| Column Name    | Data Type     | Details                 |
+| -------------- | ------------- | ---------------------   |
+| id             | integer       | not null, primary key   |
+| message_id     | integer       | not null, foreign key   |
+| photo_url      | string        | not null                |
+| createdAt      | datetime      | not null                |
+| updatedAt      | datetime      | not null                |
+
+* message_id references cheeps
+
+
+
+
+
+
+
+
 ## cheep_likes
 
 | Column Name    | Data Type     | Details                 |
