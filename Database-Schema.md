@@ -18,7 +18,7 @@
 | Column Name    | Data Type     | Details                 |
 | -------------- | ------------- | ---------------------   |
 | id             | integer       | not null, primary key   |
-| user_id        | integer       | not null,               |
+| user_id        | integer       | not null                |
 | content        | string        | not null                |
 | createdAt      | datetime      | not null                |
 | updatedAt      | datetime      | not null                |
@@ -35,6 +35,7 @@
 | createdAt      | datetime      | not null                |
 | updatedAt      | datetime      | not null                |
 
+* cheep_id references cheeps
 
 ## cheep_likes
 
@@ -42,6 +43,9 @@
 | -------------- | ------------- | ---------------------   |
 | user_id        | integer       | not null, foreign key   |
 | cheep_id       | integer       | not null, foreign key   |
+
+* user_id references users
+* cheep_id references cheeps
 
 
 
@@ -52,6 +56,9 @@
 | user_id        | integer       | not null, foreign key   |
 | cheep_id       | integer       | not null, foreign key   |
 
+* user_id references users
+* cheep_id references cheeps
+
 
 ## follows
 
@@ -59,3 +66,6 @@
 | -------------- | ------------- | ---------------------   |
 | follower_id    | integer       | not null, foreign key   |
 | followed_id    | integer       | not null, foreign key   |
+
+* follower_id references users
+* followed_id references users
