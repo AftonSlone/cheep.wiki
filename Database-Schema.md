@@ -18,7 +18,7 @@
 | Column Name    | Data Type     | Details                 |
 | -------------- | ------------- | ---------------------   |
 | id             | integer       | not null, primary key   |
-| user_id        | integer       | not null                |
+| user_id        | integer       | not null, foreign key   |
 | content        | string        | not null                |
 | createdAt      | datetime      | not null                |
 | updatedAt      | datetime      | not null                |
@@ -40,6 +40,34 @@
 
 
 
+
+
+
+## replies
+
+| Column Name    | Data Type     | Details                 |
+| -------------- | ------------- | ---------------------   |
+| id             | integer       | not null, primary key   |
+| user_id        | integer       | not null, foreign key   |
+| cheep_id       | integer       | not null, foreign key   |
+| content        | string        | not null                |
+| createdAt      | datetime      | not null                |
+| updatedAt      | datetime      | not null                |
+
+* user_ud references users
+* cheep_id references cheeps
+
+## reply_photos
+
+| Column Name    | Data Type     | Details                 |
+| -------------- | ------------- | ---------------------   |
+| id             | integer       | not null, primary key   |
+| reply_id       | integer       | not null, foreign key   |
+| photo_url      | string        | not null                |
+| createdAt      | datetime      | not null                |
+| updatedAt      | datetime      | not null                |
+
+* reply_id references replies
 
 
 
