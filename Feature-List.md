@@ -4,3 +4,15 @@
   * Users can't use certain features without logging in (like posting new cheeps liking, etc ).
 
 ## Cheeps
+  * Logged in users can post or delete cheeps.
+  
+
+## Recheeps
+ * Logged in users can chose to recheep a cheep which will make it appear on users followers timelines
+
+## Likes
+ * Logged in users can like or unlike any cheep
+
+## Replies
+ * logged in users will have the option to reply to a cheep when viewing it. 
+ * replies will be displayed when viewing a specific cheep
