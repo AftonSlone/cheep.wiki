@@ -16,3 +16,9 @@
 ## Replies
  * logged in users will have the option to reply to a cheep when viewing it. 
  * replies will be displayed when viewing a specific cheep
+
+## Notifications
+ * Logged in users can view any cheep that mentions the user's username in the content of the cheep
+
+## Messages
+ * Two users that are each following the other are able to send direct messages that are only viewable for each user. 
