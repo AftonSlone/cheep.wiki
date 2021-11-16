@@ -5,3 +5,5 @@ Welcome to the cheep wiki!
 ## [Wireframe](https://github.com/AftonSlone/cheep/wiki/Wireframe)
 
 ## [Feature List](https://github.com/AftonSlone/cheep/wiki/Feature-List)
+
+## [Users Stories](https://github.com/AftonSlone/cheep/wiki/User-Stories)
